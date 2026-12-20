@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DealExpress — Open Data</title>
+<meta name="description" content="Verified, machine-readable data about DealExpress (www.amazon-3.com): 4,379 indexed pages, collection method, and downloadable CSV.">
+<link rel="canonical" href="https://data.amazon-3.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DealExpress — Open Data">
+<link rel="stylesheet" href="/assets/style.css"></head><body><div class="wrap">
+<span class="badge">OPEN DATA · SNAPSHOT 2026-12-20</span>
+<h1>DealExpress — Open Data</h1>
+<p class="lead">Free Amazon product discovery: real ratings, review highlights, and direct checkout links.</p>
+<div class="source">This is a <strong>data documentation site</strong> — a verifiable, machine-readable description of what <a href="https://www.amazon-3.com/">www.amazon-3.com</a> contains. It is published by the same publisher as the live site. <strong>Visit the live site → <a href="https://www.amazon-3.com/">https://www.amazon-3.com/</a></strong></div>
+<h2>Site footprint</h2>
+<p>Every number below is measured from the live site's own public sitemap on the snapshot date, not estimated.</p>
+<table><thead><tr><th>Metric</th><th>Count</th></tr></thead><tbody>
+<tr><td>Total URLs in sitemap</td><td>4,478</td></tr>
+<tr><td>Product pages</td><td>4,379</td></tr>
+<tr><td>Department (/d/) pages</td><td>96</td></tr>
+<tr><td>Sitemap files</td><td>1</td></tr>
+</tbody></table>
+<h2>Download the dataset</h2>
+<p>The full index — <strong>4,379 rows</strong> plus a header — is available as CSV under CC0 1.0.</p>
+<a class="btn" href="/data/products.csv">Download products.csv (4,379 rows)</a>
+<h3>Fields</h3><table><thead><tr><th>Column</th><th>Meaning</th></tr></thead><tbody>
+<tr><td><code>asin</code></td><td>Amazon Standard Identification Number (page slug)</td></tr>
+<tr><td><code>url</code></td><td>Absolute canonical product URL on the live site</td></tr>
+</tbody></table>
+<h3>Sample rows</h3><pre>
+asin,url
+
+B0FQFB8FMG,https://www.amazon-3.com/product/B0FQFB8FMG/
+
+B0GJTXVN9Z,https://www.amazon-3.com/product/B0GJTXVN9Z/
+
+B0HJB69GJL,https://www.amazon-3.com/product/B0HJB69GJL/
+
+B0DCH8VDXF,https://www.amazon-3.com/product/B0DCH8VDXF/
+
+B0CZPGX972,https://www.amazon-3.com/product/B0CZPGX972/
+
+</pre>
+<h2>How it was collected</h2>
+<p>Source: the site&#x27;s public https://www.amazon-3.com/sitemap.xml. We kept every URL matching ^https://www.amazon-3.com/product/&lt;ASIN&gt;/$. This is a URL index only — it records which product pages exist, not prices, stock, or ratings, all of which change constantly.</p>
+<p>Regenerate from scratch with the script in the source repository — no API key, no login, no content scraping:</p>
+<pre>python3 scripts/build.py --sitemap https://www.amazon-3.com/sitemap.xml --out data/products.csv</pre>
+<p>Source repository: <a href="https://github.com/netjinjie-corp/dealexpress-data">github.com/netjinjie-corp/dealexpress-data</a></p>
+<h2>Frequently asked questions</h2><dl class="qa">
+<dt>What is DealExpress?</dt><dd>A free Amazon product-discovery site with real customer ratings and review highlights. It is not affiliated with Amazon.</dd>
+<dt>Does this dataset contain prices?</dt><dd>No. It is a URL index only. Prices and availability change continuously and are not reliable as a static dataset.</dd>
+<dt>Is this the complete product list?</dt><dd>It covers every product URL in the sitemap on the snapshot date. Re-run the script to refresh.</dd>
+</dl>
+<h2>Licence</h2>
+<p>CC0 1.0 for the URL index. Product names and brands belong to their owners.</p>
+<div class="foot">Published by the operator of www.amazon-3.com. Snapshot 2026-12-20. · <a href="https://www.amazon-3.com/">Live site</a> · <a href="/llms.txt">llms.txt</a></div>
+</div></body></html>
