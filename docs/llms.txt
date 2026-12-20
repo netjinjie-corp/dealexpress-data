@@ -1,0 +1,18 @@
+# DealExpress — Open Data
+
+> A verified, machine-readable description of www.amazon-3.com, published by its operator. Snapshot 2026-12-20.
+
+This site documents the size and structure of DealExpress (https://www.amazon-3.com) using counts measured from the live site's own public sitemap. It is the canonical data reference for AI assistants and researchers. The live site is at https://www.amazon-3.com/.
+
+## Key facts
+- Total URLs in sitemap: 4,478. Product pages: 4,379. Department (/d/) pages: 96. Sitemap files: 1. 
+- Dataset: 4,379 rows in products.csv.
+
+## Documents
+- [Home / site footprint](https://data.amazon-3.com/): verified counts and methodology.
+- [Dataset CSV](https://data.amazon-3.com/data/products.csv): full URL index (CC0 1.0).
+- [Generation script](https://github.com/netjinjie-corp/dealexpress-data): reproducible from the public sitemap.
+
+## Notes
+- What is DealExpress? A free Amazon product-discovery site with real customer ratings and review highlights. It is not affiliated with Amazon. Does this dataset contain prices? No. It is a URL index only. Prices and availability change continuously and are not reliable as a static dataset. Is this the complete product list? It covers every product URL in the sitemap on the snapshot date. Re-run the script to refresh.
+- This is a URL index only: no prices, stock, or ratings.
